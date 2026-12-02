@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beyond Clocks: Time, Causality, and State in Distributed Systems · Andrii Gakhov</title>
+  <meta name="description" content="A deep yet accessible exploration of one of the most fundamental and most misunderstood dimensions of distributed computing: time.">
+  <meta name="author" content="Andrii Gakhov">
+  <link rel="canonical" href="https://clocks.gakhov.com/">
+  <meta property="og:type" content="book">
+  <meta property="og:title" content="Beyond Clocks: Time, Causality, and State in Distributed Systems">
+  <meta property="og:description" content="A deep yet accessible exploration of one of the most fundamental and most misunderstood dimensions of distributed computing: time.">
+  <meta property="og:url" content="https://clocks.gakhov.com/">
+  <meta property="og:image" content="https://clocks.gakhov.com/assets/images/cover.webp">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/css/gakhov.css?v=4659eb79">
+  <link rel="stylesheet" href="/assets/css/site.css?v=4659eb79">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "Beyond Clocks: Time, Causality, and State in Distributed Systems",
+    "author": {"@type": "Person", "name": "Andrii Gakhov", "url": "https://gakhov.com/"}, "inLanguage": "en",
+    "datePublished": "2026", "url": "https://clocks.gakhov.com/", "image": "https://clocks.gakhov.com/assets/images/cover.webp",
+    "workExample": [{"@type": "Book", "bookFormat": "https://schema.org/Hardcover", "isbn": "9798275386394"},
+                    {"@type": "Book", "bookFormat": "https://schema.org/Paperback", "isbn": "9798275343274"},
+                    {"@type": "Book", "bookFormat": "https://schema.org/EBook", "identifier": "B0GGZF19X5"}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="/">Beyond Clocks<small>by Andrii Gakhov</small></a>
+    <nav class="nav" aria-label="Sections"><a href="#book">The book</a><a href="#contents">Contents</a><a href="#buy">Buy</a><a href="#author">Author</a><a href="#errata">Errata</a></nav>
+  </header>
+  <main>
+    <section class="intro" id="book">
+      <div class="book">
+        <img class="cover" src="/assets/images/cover.webp" width="480" height="683" alt="Cover of Beyond Clocks">
+        <div>
+          <p class="kicker">Andrii Gakhov · 2026</p>
+          <h1>Beyond Clocks</h1>
+          <p class="subtitle">Time, Causality, and State in Distributed Systems</p>
+          <p class="lede">A deep yet accessible exploration of one of the most fundamental and most misunderstood dimensions of distributed computing: time.</p>
+          <dl class="facts"><dt>Author</dt><dd>Andrii Gakhov</dd><dt>Published</dt><dd>2026</dd><dt>Hardcover</dt><dd>ISBN 979-8-2753-8639-4</dd><dt>Paperback</dt><dd>ISBN 979-8-2753-4327-4</dd><dt>E-book</dt><dd>Kindle, ASIN B0GGZF19X5</dd><dt>Language</dt><dd>English</dd></dl>
+          <p class="actions"><a class="button" href="#buy">Where to buy</a><a class="button ghost" href="#contents">Table of contents</a></p>
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <h2>About the book</h2>
+      <div class="prose-width">
+      <p>For centuries, philosophers and physicists have debated the nature of time and causality. Today, these same concepts lie at the heart of modern distributed software, where systems must reason about events that happen concurrently, across unreliable networks, without any shared global clock. The book bridges that ancient-to-modern gap, showing how timeless ideas shape today&#x27;s cloud architectures, databases, and streaming engines.</p>
+      <p>“Beyond Clocks” provides both the theoretical grounding and the practical understanding needed to design, analyze, and reason about distributed systems that rely on subtle notions of time and causality. It is ideal for engineers, researchers, and students who want to go deeper than typical system design books and understand why modern systems behave the way they do.</p>
+      </div>
+    </section>
+    <section id="contents">
+      <h2>Table of contents</h2>
+      <ol class="toc">
+        <li><h3>Foundations of Time</h3><p>Philosophical and physical perspectives, how time is measured, and why synchronizing clocks at global scale is inherently difficult.</p><ul><li>Philosophy of Time</li><li>Time in Physics</li><li>Measuring of Time</li><li>Synchronization</li><li>Global Time</li></ul></li>
+        <li><h3>Causality</h3><p>The happened-before relation, causal chains, and how distributed systems establish ordering without physical time.</p><ul><li>Events</li><li>Happened-before</li><li>Probabilistic Causality</li></ul></li>
+        <li><h3>Virtual Time</h3><p>Virtual time mechanisms – scalar, vector, matrix, and hybrid logical clocks – forming the backbone of consistency and coordination in decentralized systems.</p><ul><li>Physical Time</li><li>Scalar Clocks</li><li>Vector Clocks</li><li>Matrix Clocks</li><li>Hybrid Time</li></ul></li>
+        <li><h3>Distributed State and Consistency</h3><p>Communication models, message ordering, global snapshots, and the constraints that make consistency hard.</p><ul><li>Communication Channels</li><li>Message Delivery Order</li><li>Global State</li><li>Consistent Checkpoints</li></ul></li>
+        <li><h3>Checkpointing Algorithms</h3><p>From classic snapshot algorithms to proactive consistency techniques used in modern fault-tolerant platforms.</p><ul><li>Foundational Snapshots</li><li>Optimized Snapshots</li><li>Proactive Consistency</li></ul></li>
+        <li><h3>Applications</h3><p>How these ideas are implemented in production systems: Riak (version vectors), Apache Flink (checkpointing), MongoDB (causal consistency), and ZooKeeper (transaction ordering).</p><ul><li>Version Vectors in Riak</li><li>Causal Consistency in MongoDB</li><li>ZooKeeper Transaction ID</li><li>Checkpointing in Flink</li></ul></li>
+      </ol>
+    </section>
+    <section id="buy">
+      <h2>Where to buy</h2>
+      <div class="stores">
+        <div><h3>Amazon</h3><p class="muted small">Hardcover, paperback and Kindle e-book</p><ul><li><a href="https://www.amazon.com/dp/B0GGZF19X5">United States</a></li><li><a href="https://www.amazon.co.uk/dp/B0GGZF19X5">United Kingdom</a></li><li><a href="https://www.amazon.de/dp/B0GGZF19X5">Germany</a></li><li><a href="https://www.amazon.fr/dp/B0GGZF19X5">France</a></li><li><a href="https://www.amazon.es/dp/B0GGZF19X5">Spain</a></li><li><a href="https://www.amazon.it/dp/B0GGZF19X5">Italy</a></li><li><a href="https://www.amazon.nl/dp/B0GGZF19X5">Netherlands</a></li><li><a href="https://www.amazon.pl/dp/B0GGZF19X5">Poland</a></li><li><a href="https://www.amazon.se/dp/B0GGZF19X5">Sweden</a></li><li><a href="https://www.amazon.com.be/dp/B0GGZF19X5">Belgium</a></li><li><a href="https://www.amazon.ie/dp/B0GGZF19X5">Ireland</a></li><li><a href="https://www.amazon.co.jp/dp/B0GGZF19X5">Japan</a></li><li><a href="https://www.amazon.ca/dp/B0GGZF19X5">Canada</a></li><li><a href="https://www.amazon.com.au/dp/B0GGZF19X5">Australia</a></li></ul></div>
+      </div>
+    </section>
+    <section id="author">
+      <h2>About the author</h2>
+      <div class="person small">
+        <img src="/assets/images/gakhov.jpg" width="200" height="200" alt="Portrait of Andrii Gakhov">
+        <div class="prose-width"><p>Andrii Gakhov is a mathematician and software engineer holding a Ph.D. in mathematical modeling and numerical methods. He has been a teacher in the School of Computer Science at V. N. Karazin Kharkiv National University in Ukraine for a number of years and currently works as CTO at ferret go GmbH, the leading community moderation, automation, and analytics company in Germany. His fields of interest include software design, data processing, and distributed systems. He is also the author of “Probabilistic Data Structures and Algorithms for Big Data Applications”.</p><span class="links"><a href="https://gakhov.com/">gakhov.com</a><a href="https://gakhov.com/author/">Other books</a><a href="https://www.linkedin.com/in/gakhov">LinkedIn</a><a href="https://x.com/gakhov">X</a><a href="https://amazon.com/author/gakhov">Amazon author page</a></span></div>
+      </div>
+    </section>
+    <section id="errata">
+      <h2>Errata</h2>
+      <p class="prose-width">Found an error that is not in the list below? Please write to
+      <a href="mailto:clocks@gakhov.com?subject=Beyond%20Clocks%3A%20error">clocks@gakhov.com</a>. Once it is confirmed, it appears here.</p>
+      <p class="muted">No errors have been reported yet.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <p><b>Beyond Clocks</b>: Time, Causality, and State in Distributed Systems</p>
+      <p>© 2026 <a href="https://gakhov.com/">Andrii Gakhov</a> · <a href="mailto:clocks@gakhov.com">clocks@gakhov.com</a></p>
+    </div>
+    <div>
+      <p><b>Impressum</b>: Andrii Gakhov · Eintrachtstr. 1 · 13187 Berlin</p>
+      <p><b>Privacy</b>: this site sets no cookies and loads no third-party content.</p>
+    </div>
+  </footer>
+</body>
+</html>

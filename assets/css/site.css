@@ -1,0 +1,3 @@
+/* clocks.gakhov.com: the accent is the amber of the cover; everything else is gakhov.css (shared). */
+:root { --accent: #9a5800; }
+@media (prefers-color-scheme: dark) { :root { --accent: #f0a63a; --accent-ink: #1b1206; } }
